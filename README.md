@@ -1,25 +1,14 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&pause=1000&color=F7A8B8&center=true&vCenter=true&width=435&lines=Projeto+em+Java;Cálculo+de+IMC;Praticando+Lógica+de+Programação;Iniciando+na+linguagem+Java+☕" />
-</p>
+<h1>✧ Calculadora de IMC em Java ✧</h1>
 
-<h1 align="center">✧ Calculadora de IMC em Java ✧</h1>
-
-<p align="center">
+<p>
 Aplicação console desenvolvida para calcular o <b>Índice de Massa Corporal (IMC)</b>,
 praticando conceitos fundamentais de lógica de programação e estruturas condicionais.
 </p>
 
----
-
-## ✦ Sobre o Projeto
-
 Este projeto solicita o **peso** e a **altura** do usuário através do terminal e realiza o cálculo do IMC utilizando a fórmula:
 
-<p align="center">
+$$IMC = \frac{peso}{altura^{2}}$$
 
-**IMC = peso / altura²**
-
-</p>
 
 Após o cálculo, o programa classifica automaticamente o resultado em categorias como:
 
@@ -30,7 +19,6 @@ Após o cálculo, o programa classifica automaticamente o resultado em categoria
 
 A classificação é feita utilizando estruturas condicionais encadeadas (`if / else if / else`).
 
----
 
 ## ✦ Preview
 
@@ -41,26 +29,30 @@ Digite a sua altura: 1.75
 IMC: 22.85
 Classificação: Peso Normal
 ```
-✦ Tecnologias Utilizadas
-<p> <img align="left" alt="Java" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"/> </p> <br>
 
-☕ Java
-✦ Conceitos Praticados
+✦ Conceitos Praticados <br>
 
-🌸 Entrada de dados com Scanner
-🌸 Tipagem double para cálculos decimais
-🌸 Operadores aritméticos
-🌸 Estruturas condicionais (if / else if / else)
-🌸 Lógica de classificação por intervalos
+- Entrada de dados com Scanner<br>
+- Tipagem double para cálculos decimais<br>
+- Operadores aritméticos<br>
+- Estruturas condicionais (if / else if / else)<br>
+- Lógica de classificação por intervalos<br>
 
 ---
 
-## ✦ Fluxo do Programa
+
+<h4 align="center">✦ Fluxo do Programa ✦</h4>
 
 ```mermaid
 flowchart TD
 
-A[Início] --> B[Solicitar peso]
+%% estilos aesthetic
+classDef inicio fill:#be99ff,stroke:#ffffff,color:#ffffff,stroke-width:2px;
+classDef processo fill:#e39cff,stroke:#ffffff,color:#ffffff,stroke-width:1px;
+classDef decisao fill:#e39cff,stroke:#ffffff,color:#ffffff,stroke-width:1px;
+classDef fimNode fill:#be99ff,stroke:#ffffff,color:#ffffff,stroke-width:2px;
+
+A([Início]) --> B[Solicitar peso]
 B --> C[Solicitar altura]
 C --> D[Calcular IMC]
 D --> E{Classificar IMC}
@@ -70,7 +62,23 @@ E -->|18.5 - 24.9| G[Peso normal]
 E -->|25 - 29.9| H[Sobrepeso]
 E -->|30+| I[Obesidade]
 
-F --> J[Fim]
+F --> J([Fim])
 G --> J
 H --> J
 I --> J
+
+%% aplicar estilos
+class A inicio;
+class B,C,D processo;
+class E decisao;
+class F,G,H,I processo;
+class J fimNode;
+```
+---
+
+<p align="center">
+  <b>By Kauany Barbosa</b> 🌸
+  <br>
+  <sub> Iniciante em Desenvolvimento • Java </sub>
+</p>
+
